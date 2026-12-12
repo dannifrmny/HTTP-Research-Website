@@ -147,7 +147,6 @@ function updateTimer() {
 function gradeQuiz() {
     if (finished) return;
 
-    updateTimer();
     finished = true;
     clearInterval(intervalId);
 
@@ -178,7 +177,7 @@ function gradeQuiz() {
 
         const title = document.createElement("h3");
         title.textContent =
-            `Question ${index + 1}: ${correct ? "Correct" : "Incorrect"}`;
+            `Question ${index + 1}: ${correct ? "Correct" : "Incorrect"} (${correct ? 1 : 0}/1 point)`;
 
         const userAnswer = document.createElement("p");
 

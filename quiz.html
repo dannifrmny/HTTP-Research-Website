@@ -37,8 +37,9 @@
             You have 10 minutes to complete the quiz.
         </p>
 
-        <p id="timer">Time Remaining: 10:00</p>
-
+<p id="timer" role="timer" aria-live="off">
+    Time Remaining: 10:00
+</p>
         <!-- The 10 quiz questions go inside this form -->
         <form id="quiz-form">
 
@@ -135,8 +136,11 @@
     </section>
 
     <!-- Results will appear after submission -->
-    <section id="quiz-results" hidden></section>
-
+<section id="quiz-results"
+         aria-label="Quiz Results"
+         tabindex="-1"
+         hidden>
+</section>
 </main>
 
 
